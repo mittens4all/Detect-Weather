@@ -1,0 +1,32 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "v1.0.0 - Pack by Mittens4all - Detect Weather",
+        "name": "Detect Weather",
+        "uuid": "349e99fe-4ee0-46ad-9ef3-5897d822348a",
+        "version": [ 1, 0, 0 ],
+        "min_engine_version": [ 1, 21, 100 ]
+    },
+    "modules": [
+        {
+            "description": "Scripts Module",
+            "type": "script",
+            "language": "javascript",
+            "uuid": "5d7e62da-4fe6-47a4-a750-f3858fca4e56",
+            "entry": "scripts/main.js",
+            "version": [ 1, 0, 0 ]
+        }
+    ],
+    "dependencies": [ 
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.1.0"
+        }
+    ],
+    "metadata": {
+        "authors": [ "mittens4all" ],
+        "license": "MIT",
+        "url": "https://github.com/mittens4all/",
+        "product_type": "addon"
+    }
+}
